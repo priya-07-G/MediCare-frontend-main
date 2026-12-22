@@ -54,7 +54,7 @@ function Login() {
       <div className="auth-card">
         <div className="auth-brand">
           <Pill size={30} />
-          <h2>MediTrack</h2>
+          <h2>MediCare</h2>
         </div>
 
         <h1>Welcome Back!</h1>
